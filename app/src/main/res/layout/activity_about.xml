@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="درباره برنامه"
+            android:textColor="@color/primary"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اپلیکیشن رسم و نمایش نمودارهای آماری"
+            android:textColor="@color/text"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="نام دانشجو: نام و نام خانوادگی خود را وارد کنید\n\nشماره دانشجویی: شماره دانشجویی خود را وارد کنید\n\nنام درس: برنامه‌نویسی موبایل ۲\n\nنام استاد: نام استاد را وارد کنید\n\nعنوان برنامه: اپلیکیشن رسم و نمایش نمودارهای آماری\n\n\nاین برنامه با زبان Java و با استفاده از Canvas و Paint توسعه داده شده است."
+            android:textColor="@color/text"
+            android:textSize="16sp"
+            android:lineSpacingExtra="8dp"
+            android:background="@drawable/card_background"
+            android:padding="20dp" />
+
+    </LinearLayout>
+</ScrollView>

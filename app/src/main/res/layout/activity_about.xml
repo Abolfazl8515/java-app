@@ -33,7 +33,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="نام دانشجو: نام و نام خانوادگی خود را وارد کنید\n\nشماره دانشجویی: شماره دانشجویی خود را وارد کنید\n\nنام درس: برنامه‌نویسی موبایل ۲\n\nنام استاد: نام استاد را وارد کنید\n\nعنوان برنامه: اپلیکیشن رسم و نمایش نمودارهای آماری\n\n\nاین برنامه با زبان Java و با استفاده از Canvas و Paint توسعه داده شده است."
+            android:text=" :ابوالفضل بوربوری\n\nشماره دانشجویی:49014567179\n\nنام درس: برنامه‌نویسی موبایل ۲\n\nنام استاد: نام استاد را وارد کنید\n\nعنوان برنامه: اپلیکیشن رسم و نمایش نمودارهای آماری\n\n\nاین برنامه با زبان Java و با استفاده از Canvas و Paint توسعه داده شده است."
             android:textColor="@color/text"
             android:textSize="16sp"
             android:lineSpacingExtra="8dp"
